@@ -1,0 +1,16 @@
+package utilitaires;
+
+public class Couleurs {
+    public static final String RESET = "\u001B[0m";
+    public static final String ROUGE = "\u001B[31m";
+    public static final String VERT = "\u001B[32m";
+    public static final String JAUNE = "\u001B[33m";
+    public static final String BLEU = "\u001B[34m";
+    public static final String VIOLET = "\u001B[35m";
+    public static final String CYAN = "\u001B[36m";
+    public static final String GRAS = "\u001B[1m";
+
+    public static String colorer(String texte, String couleur) {
+        return couleur + texte + RESET;
+    }
+}
